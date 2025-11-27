@@ -497,7 +497,7 @@ export default function Home() {
                       cx="50%"
                       cy="50%"
                       labelLine={false}
-                      label={({ name, percent }) => name ? `${name.split(' ').slice(0, 2).join(' ')} ${(percent * 100).toFixed(0)}%` : ''}
+                      label={({ name, percent }) => (name && percent !== undefined) ? `${name.split(' ').slice(0, 2).join(' ')} ${(percent * 100).toFixed(0)}%` : ''}
 
 
                       fill="#8884d8"
